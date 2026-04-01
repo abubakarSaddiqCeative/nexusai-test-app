@@ -190,28 +190,52 @@ export function Navbar() {
       </Toolbar>
 
       {/* Mobile Drawer */}
-      <Drawer anchor="right" open={drawerOpen} onClose={() => setDrawerOpen(false)}>
-        <Box sx={{ width: 260, pt: 2 }}>
-          <List>
-            {navLinks.map((link) => (
-              <ListItemButton key={link.label} component="a" href={link.href} onClick={() => setDrawerOpen(false)}>
-                <ListItemText primary={`${link.icon}  ${link.label}`} />
-              </ListItemButton>
-            ))}
-            <Divider sx={{ my: 1 }} />
+      <Drawer anchor="right" open={drawerOpen} onClose={() => setDrawerOpen(false)}
+        PaperProps={{ sx: { width: { xs: "80vw", sm: 280 } } }}>
+        <Box sx={{ pt: 2 }}>
+          {/* Drawer logo */}
+          <Box sx={{ display: "flex", alignItems: "center", gap: 1, px: 2, mb: 2 }}>
+            <Box sx={{ width: 28, height: 28, backgroundColor: "#C45C26", borderRadius: 1, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 800, fontSize: "0.8rem" }}>N</Box>
+            <Box component="span" sx={{ fontWeight: 700, fontSize: "1rem", color: "#1A1A1A" }}>NexusAI</Box>
+          </Box>
+          <Divider sx={{ mb: 1 }} />
+          <List disablePadding>
+            {navLinks.map((link) => {
+              const isActive = pathname === link.href
+              return (
+                <ListItemButton
+                  key={link.label}
+                  component="a"
+                  href={link.href}
+                  onClick={() => setDrawerOpen(false)}
+                  sx={{ px: 2, py: 1, backgroundColor: isActive ? "#F0EFEC" : "transparent" }}
+                >
+                  <Box component="span" sx={{ mr: 1.5, fontSize: "1rem" }}>{link.icon}</Box>
+                  <ListItemText
+                    primary={link.label}
+                    primaryTypographyProps={{ fontSize: "0.9rem", fontWeight: isActive ? 700 : 400, color: isActive ? "#1A1A1A" : "#555" }}
+                  />
+                </ListItemButton>
+              )
+            })}
+            <Divider sx={{ my: 1.5 }} />
             {user ? (
-              <ListItemButton onClick={handleLogout}>
-                <ListItemText primary="Sign out" sx={{ color: "#4DA3FF" }} />
+              <ListItemButton onClick={handleLogout} sx={{ px: 2 }}>
+                <ListItemText primary="Sign out" primaryTypographyProps={{ color: "#C45C26", fontWeight: 600 }} />
               </ListItemButton>
             ) : (
-              <>
-                <ListItemButton component="a" href="/signin">
-                  <ListItemText primary="Sign in" />
-                </ListItemButton>
-                <ListItemButton component="a" href="/signup">
-                  <ListItemText primary="Try free →" sx={{ color: "#4DA3FF", fontWeight: 600 }} />
-                </ListItemButton>
-              </>
+              <Box sx={{ px: 2, display: "flex", flexDirection: "column", gap: 1 }}>
+                <Button component="a" href="/signin" fullWidth variant="outlined"
+                  sx={{ borderColor: "rgba(0,0,0,0.15)", color: "#1A1A1A", textTransform: "none", fontWeight: 500 }}
+                  onClick={() => setDrawerOpen(false)}>
+                  Sign in
+                </Button>
+                <Button component="a" href="/signup" fullWidth variant="contained"
+                  sx={{ backgroundColor: "#C45C26", "&:hover": { backgroundColor: "#A8481B" }, textTransform: "none" }}
+                  onClick={() => setDrawerOpen(false)}>
+                  Try free →
+                </Button>
+              </Box>
             )}
           </List>
         </Box>
