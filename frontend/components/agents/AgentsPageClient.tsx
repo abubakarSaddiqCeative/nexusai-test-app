@@ -9,9 +9,9 @@ interface AgentsPageClientProps {
 
 export function AgentsPageClient({ agents }: AgentsPageClientProps) {
   return (
-    <Box sx={{ backgroundColor: "#F5F0EB", minHeight: "100vh", display: "flex" }}>
+    <Box sx={{ backgroundColor: "#F5F0EB", minHeight: "100vh", display: "flex", flexDirection: { xs: "column", md: "row" } }}>
       {/* Left panel */}
-      <Box sx={{ width: { xs: "100%", md: 380 }, backgroundColor: "#F5F0EB", p: { xs: 3, md: 4 }, borderRight: "1px solid rgba(0,0,0,0.08)" }}>
+      <Box sx={{ width: { xs: "100%", md: 380 }, flexShrink: 0, backgroundColor: "#F5F0EB", p: { xs: 3, md: 4 }, borderRight: { md: "1px solid rgba(0,0,0,0.08)" }, borderBottom: { xs: "1px solid rgba(0,0,0,0.08)", md: "none" } }}>
         <Typography sx={{ fontSize: "1.5rem", fontWeight: 800, color: "#1A1A1A", mb: 1 }}>Agent Builder</Typography>
         <Typography sx={{ fontSize: "0.9rem", color: "#666", mb: 4 }}>
           Create powerful AI agents using any model. Pick a template or start from scratch.
@@ -40,7 +40,7 @@ export function AgentsPageClient({ agents }: AgentsPageClientProps) {
       </Box>
 
       {/* Right panel - Templates */}
-      <Box sx={{ width: { xs: "100%", md: 380 }, p: 3, backgroundColor: "#fff", borderLeft: "1px solid rgba(0,0,0,0.08)", overflowY: "auto" }}>
+      <Box sx={{ width: { xs: "100%", md: 380 }, flexShrink: 0, p: 3, backgroundColor: "#fff", borderLeft: { md: "1px solid rgba(0,0,0,0.08)" }, overflowY: "auto" }}>
         <Typography sx={{ fontSize: "0.75rem", fontWeight: 700, color: "#888", letterSpacing: "0.08em", mb: 2 }}>
           AGENT TEMPLATES
         </Typography>

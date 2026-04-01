@@ -25,9 +25,9 @@ export function ComparisonSection({ rows }: ComparisonSectionProps) {
   return (
     <Box sx={{ backgroundColor: "#F5F0EB", py: { xs: 6, md: 8 }, px: { xs: 2, md: 6 } }}>
       <Box sx={{ maxWidth: 1200, mx: "auto" }}>
-        <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", mb: 2 }}>
-          <Box>
-            <Typography sx={{ fontSize: "1.5rem", fontWeight: 700, color: "#1A1A1A" }}>
+        <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", mb: 2, flexWrap: "wrap", gap: 1 }}>
+          <Box sx={{ flex: 1, minWidth: 0 }}>
+            <Typography sx={{ fontSize: { xs: "1.25rem", md: "1.5rem" }, fontWeight: 700, color: "#1A1A1A" }}>
               Flagship Model Comparison
             </Typography>
             <Typography sx={{ fontSize: "0.875rem", color: "#666", mt: 0.5 }}>

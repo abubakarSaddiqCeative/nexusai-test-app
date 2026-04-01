@@ -17,17 +17,17 @@ export default async function DiscoverPage() {
               sx={{
                 backgroundColor: "#fff",
                 borderRadius: 3,
-                px: 3,
+                px: { xs: 2, sm: 3 },
                 py: 2.5,
                 border: "1px solid rgba(0,0,0,0.07)",
                 display: "flex",
-                gap: 3,
+                gap: { xs: 2, sm: 3 },
                 cursor: "pointer",
                 transition: "all 0.2s",
                 "&:hover": { boxShadow: "0 4px 12px rgba(0,0,0,0.08)" },
               }}
             >
-              <Box sx={{ textAlign: "center", flexShrink: 0, width: 48 }}>
+              <Box sx={{ textAlign: "center", flexShrink: 0, width: { xs: 36, sm: 48 } }}>
                 <Typography sx={{ fontSize: "0.7rem", fontWeight: 700, color: "#888", letterSpacing: "0.08em" }}>
                   {article.month}
                 </Typography>

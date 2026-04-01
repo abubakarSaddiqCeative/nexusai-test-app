@@ -16,9 +16,13 @@ import {
   Divider,
   Tabs,
   Tab,
+  Drawer,
+  useMediaQuery,
+  useTheme,
 } from "@mui/material"
 import SearchIcon from "@mui/icons-material/Search"
 import CloseIcon from "@mui/icons-material/Close"
+import FilterListIcon from "@mui/icons-material/FilterList"
 import type { AIModel, AILab } from "@/types"
 
 const CATEGORIES = ["All", "Language", "Code", "Vision", "Image Gen", "Audio", "Open Source", "Video Generation"]
@@ -202,6 +206,9 @@ export function MarketplacePage({ models, labs }: MarketplacePageProps) {
   const [minRating, setMinRating] = useState<"any" | "4+" | "4.5+">("any")
   const [selectedModel, setSelectedModel] = useState<AIModel | null>(null)
   const [modalOpen, setModalOpen] = useState(false)
+  const [filterDrawerOpen, setFilterDrawerOpen] = useState(false)
+  const theme = useTheme()
+  const isMobileFilter = useMediaQuery(theme.breakpoints.down("lg"))
 
   const toggleProvider = useCallback((provider: string) => {
     setSelectedProviders((prev) =>
@@ -310,9 +317,101 @@ export function MarketplacePage({ models, labs }: MarketplacePageProps) {
         </Box>
       </Box>
 
+      {/* Mobile filter button */}
+      {isMobileFilter && (
+        <Box sx={{ maxWidth: 1400, mx: "auto", px: { xs: 2, md: 3 }, pt: 2 }}>
+          <Button
+            startIcon={<FilterListIcon />}
+            onClick={() => setFilterDrawerOpen(true)}
+            variant="outlined"
+            size="small"
+            sx={{
+              borderColor: "rgba(0,0,0,0.18)",
+              color: "#555",
+              borderRadius: 20,
+              fontSize: "0.8rem",
+              textTransform: "none",
+              fontWeight: 600,
+            }}
+          >
+            Filters
+          </Button>
+        </Box>
+      )}
+
+      {/* Mobile filter Drawer */}
+      <Drawer
+        anchor="left"
+        open={filterDrawerOpen}
+        onClose={() => setFilterDrawerOpen(false)}
+        PaperProps={{ sx: { width: { xs: "85vw", sm: 300 }, p: 3, backgroundColor: "#fff" } }}
+      >
+        <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: "center", mb: 2 }}>
+          <Typography sx={{ fontWeight: 700, fontSize: "1rem", color: "#1A1A1A" }}>Filters</Typography>
+          <IconButton size="small" onClick={() => setFilterDrawerOpen(false)}><CloseIcon fontSize="small" /></IconButton>
+        </Box>
+
+        <Box sx={{ backgroundColor: "#fff", borderRadius: 2, p: 2, mb: 2, border: "1px solid rgba(77,163,255,0.28)" }}>
+          <Typography sx={{ fontSize: "0.8rem", fontWeight: 700, color: "#4DA3FF", mb: 0.75 }}>+ Need help choosing?</Typography>
+          <Typography sx={{ fontSize: "0.75rem", color: "#666", lineHeight: 1.5 }}>Chat with our AI guide for a personalised recommendation in 60 seconds.</Typography>
+        </Box>
+
+        <Typography sx={{ fontSize: "0.7rem", fontWeight: 700, color: "#888", mb: 1, letterSpacing: "0.05em" }}>PROVIDER</Typography>
+        <Box sx={{ mb: 2 }}>
+          {PROVIDERS.slice(0, 7).map((p) => (
+            <FormControlLabel
+              key={p}
+              control={<Checkbox size="small" checked={selectedProviders.includes(p)} onChange={() => toggleProvider(p)} sx={{ "&.Mui-checked": { color: "#4DA3FF" }, py: 0.25 }} />}
+              label={<Typography sx={{ fontSize: "0.8125rem", color: "#444" }}>{p}</Typography>}
+              sx={{ display: "flex", mx: 0 }}
+            />
+          ))}
+        </Box>
+
+        <Typography sx={{ fontSize: "0.7rem", fontWeight: 700, color: "#888", mb: 1, letterSpacing: "0.05em" }}>PRICING MODEL</Typography>
+        <Box sx={{ mb: 2 }}>
+          {PRICING_MODELS.map((p) => (
+            <FormControlLabel
+              key={p}
+              control={<Checkbox size="small" checked={selectedPricing.includes(p)} onChange={() => setSelectedPricing((prev) => prev.includes(p) ? prev.filter((x) => x !== p) : [...prev, p])} sx={{ "&.Mui-checked": { color: "#4DA3FF" }, py: 0.25 }} />}
+              label={<Typography sx={{ fontSize: "0.8125rem", color: "#444" }}>{p}</Typography>}
+              sx={{ display: "flex", mx: 0 }}
+            />
+          ))}
+        </Box>
+
+        <Typography sx={{ fontSize: "0.7rem", fontWeight: 700, color: "#888", mb: 1, letterSpacing: "0.05em" }}>MIN RATING</Typography>
+        <Box sx={{ display: "flex", gap: 0.75, flexWrap: "wrap" }}>
+          {(["any", "4+", "4.5+"] as const).map((r) => (
+            <Button
+              key={r}
+              size="small"
+              onClick={() => setMinRating(r)}
+              sx={{
+                borderRadius: 10, fontSize: "0.75rem", px: 1.5, py: 0.25, minWidth: 0,
+                backgroundColor: minRating === r ? "#4DA3FF" : "#F5F0EB",
+                color: minRating === r ? "#fff" : "#555",
+                "&:hover": { backgroundColor: minRating === r ? "#2F86E6" : "#EDE8E2" },
+              }}
+            >
+              {r === "any" ? "Any" : r === "4+" ? "4+ ⭐" : "4.5+ ⭐"}
+            </Button>
+          ))}
+        </Box>
+
+        <Button
+          fullWidth
+          variant="contained"
+          onClick={() => setFilterDrawerOpen(false)}
+          sx={{ mt: 3, backgroundColor: "#4DA3FF", borderRadius: 2, fontWeight: 700, textTransform: "none", "&:hover": { backgroundColor: "#2F86E6" } }}
+        >
+          Apply Filters
+        </Button>
+      </Drawer>
+
       {/* Main content */}
       <Box sx={{ maxWidth: 1400, mx: "auto", display: "flex", gap: 3, p: { xs: 2, md: 3 } }}>
-        {/* Sidebar */}
+        {/* Sidebar (desktop only) */}
         <Box sx={{ width: 200, flexShrink: 0, display: { xs: "none", lg: "block" } }}>
           {/* Helper card */}
           <Box sx={{ backgroundColor: "#fff", borderRadius: 2, p: 2, mb: 2, border: "1px solid rgba(77,163,255,0.28)" }}>

@@ -18,7 +18,7 @@ export function Footer() {
         }}
       >
         <Typography sx={{ fontWeight: 700, fontSize: "1rem" }}>NexusAI Model Marketplace</Typography>
-        <Box sx={{ display: "flex", gap: 3 }}>
+        <Box sx={{ display: "flex", gap: 3, flexWrap: "wrap" }}>
           {["Models", "Research", "API", "Privacy", "Terms"].map((item) => (
             <Link key={item} href="#" underline="none" sx={{ color: "#999", fontSize: "0.875rem", "&:hover": { color: "#fff" } }}>
               {item}
