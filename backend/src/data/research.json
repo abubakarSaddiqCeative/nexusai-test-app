@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gemini-sota-reasoning",
+    "title": "Gemini 2.5 Pro achieves new SOTA on reasoning benchmarks",
+    "summary": "Scores 83.2% on AIME 2025 math competition, outperforming all prior models on reasoning-intensive tasks.",
+    "labId": "google",
+    "lab": "Google DeepMind",
+    "publishedAt": "2026-03-26T00:00:00.000Z",
+    "tags": ["Just Released", "Reasoning", "SOTA"],
+    "tagColor": "#1565C0",
+    "month": "MAR",
+    "day": 26
+  },
+  {
+    "id": "scaling-multimodal",
+    "title": "Scaling laws for multimodal models: new empirical findings",
+    "summary": "Research reveals unexpected scaling dynamics when combining vision and language — efficiency gains plateau earlier than expected.",
+    "labId": "openai",
+    "lab": "MIT CSAIL",
+    "publishedAt": "2026-03-22T00:00:00.000Z",
+    "tags": ["Research", "Multimodal", "Scaling"],
+    "tagColor": "#6B7280",
+    "month": "MAR",
+    "day": 22
+  },
+  {
+    "id": "constitutional-ai-v2",
+    "title": "Constitutional AI v2: improved alignment through iterative refinement",
+    "summary": "New methodology achieves 40% reduction in harmful outputs while preserving capability on standard benchmarks.",
+    "labId": "anthropic",
+    "lab": "Anthropic",
+    "publishedAt": "2026-03-18T00:00:00.000Z",
+    "tags": ["Safety", "Alignment", "Anthropic"],
+    "tagColor": "#C45C26",
+    "month": "MAR",
+    "day": 18
+  },
+  {
+    "id": "llama4-multimodal",
+    "title": "Llama 4 Scout & Maverick: natively multimodal from the ground up",
+    "summary": "17B MoE architecture trained on 40 trillion tokens with native understanding across text, image, and video.",
+    "labId": "meta",
+    "lab": "Meta AI",
+    "publishedAt": "2026-03-15T00:00:00.000Z",
+    "tags": ["Open Source", "Multimodal", "MoE"],
+    "tagColor": "#2E7D32",
+    "month": "MAR",
+    "day": 15
+  },
+  {
+    "id": "long-context-recall",
+    "title": "Long-context recall: how models handle 1M+ token windows",
+    "summary": "Comprehensive evaluation shows sharp recall degradation beyond 200K tokens for most models tested.",
+    "labId": "openai",
+    "lab": "Stanford NLP",
+    "publishedAt": "2026-03-10T00:00:00.000Z",
+    "tags": ["Research", "Long Context", "Evaluation"],
+    "tagColor": "#6B7280",
+    "month": "MAR",
+    "day": 10
+  },
+  {
+    "id": "deepseek-r1-open",
+    "title": "DeepSeek-R1 open weights: reproducing frontier reasoning at minimal cost",
+    "summary": "Full weight release enables fine-tuning for domain-specific reasoning at a fraction of frontier model costs.",
+    "labId": "deepseek",
+    "lab": "DeepSeek",
+    "publishedAt": "2026-03-05T00:00:00.000Z",
+    "tags": ["Open Source", "Reasoning", "Fine-tuning"],
+    "tagColor": "#1890FF",
+    "month": "MAR",
+    "day": 5
+  },
+  {
+    "id": "claude-opus-agents",
+    "title": "Claude Opus 4.6 & Sonnet 4.6 — Adaptive Thinking and 1M context",
+    "summary": "Adaptive Thinking and 1M token context (beta) mark a major leap in agent capability. Now the most intelligent Claude for coding and agentic tasks.",
+    "labId": "anthropic",
+    "lab": "Anthropic",
+    "publishedAt": "2026-03-01T00:00:00.000Z",
+    "tags": ["Just Released", "Hot", "Agents"],
+    "tagColor": "#FF4500",
+    "month": "MAR",
+    "day": 1
+  },
+  {
+    "id": "gemini-thought-signatures",
+    "title": "Gemini 3.1 Pro — Thought Signatures",
+    "summary": "Thought Signatures bring new transparency to deep reasoning. 5M context window makes it the go-to for ultra-long document analysis.",
+    "labId": "google",
+    "lab": "Google DeepMind",
+    "publishedAt": "2026-02-25T00:00:00.000Z",
+    "tags": ["Hot", "Reasoning", "Long Context"],
+    "tagColor": "#FF4500",
+    "month": "FEB",
+    "day": 25
+  }
+]

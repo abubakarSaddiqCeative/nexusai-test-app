@@ -1,0 +1,27 @@
+{
+  "name": "nexusai-test",
+  "version": "1.0.0",
+  "description": "Full-stack AI Model Marketplace with 525+ models",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend & npm run start:dev --workspace=backend",
+    "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
+    "lint": "npm run lint --workspace=frontend && npm run lint --workspace=backend",
+    "start": "npm start --workspace=frontend & npm start --workspace=backend",
+    "install-all": "npm install && npm install --workspace=frontend && npm install --workspace=backend"
+  },
+  "keywords": [
+    "ai",
+    "models",
+    "marketplace",
+    "nextjs",
+    "nestjs",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

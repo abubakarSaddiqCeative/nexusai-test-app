@@ -1,0 +1,62 @@
+[
+  {
+    "id": "research-agent",
+    "name": "Research Agent",
+    "description": "Automates web research, summarises findings, and generates structured reports on demand.",
+    "category": "Research",
+    "modelId": "gpt-4o",
+    "tags": ["GPT-4o", "Web search", "Reports"],
+    "difficulty": "Intermediate",
+    "emoji": "🔍"
+  },
+  {
+    "id": "customer-support",
+    "name": "Customer Support Agent",
+    "description": "Handles tickets, FAQs, and escalates complex issues with full conversation context.",
+    "category": "Support",
+    "modelId": "gpt-4o",
+    "tags": ["GPT-4o", "Ticketing", "Escalation"],
+    "difficulty": "Beginner",
+    "emoji": "💼"
+  },
+  {
+    "id": "code-review",
+    "name": "Code Review Agent",
+    "description": "Reviews pull requests, flags bugs, suggests improvements, and explains changes inline.",
+    "category": "Development",
+    "modelId": "claude-sonnet-4-6",
+    "tags": ["Claude 3.7", "GitHub", "Code"],
+    "difficulty": "Advanced",
+    "emoji": "💻"
+  },
+  {
+    "id": "content-writer",
+    "name": "Content Writer Agent",
+    "description": "Generates SEO-optimised blog posts, social media content, and marketing copy at scale.",
+    "category": "Marketing",
+    "modelId": "gpt-5-2",
+    "tags": ["GPT-5.2", "SEO", "Marketing"],
+    "difficulty": "Beginner",
+    "emoji": "✍️"
+  },
+  {
+    "id": "data-analyst",
+    "name": "Data Analyst Agent",
+    "description": "Processes CSV/Excel files, identifies trends, and generates visualisation-ready insights.",
+    "category": "Analytics",
+    "modelId": "claude-opus-4-6",
+    "tags": ["Claude Opus", "CSV", "Charts"],
+    "difficulty": "Intermediate",
+    "emoji": "📊"
+  },
+  {
+    "id": "multilingual-translator",
+    "name": "Multilingual Translator",
+    "description": "Translates documents across 119+ languages while preserving formatting and tone.",
+    "category": "Translation",
+    "modelId": "qwen3-max",
+    "tags": ["Qwen3", "119 langs", "Formatting"],
+    "difficulty": "Beginner",
+    "emoji": "🌍"
+  }
+]

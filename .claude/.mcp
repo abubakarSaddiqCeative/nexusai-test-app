@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "project": "nexusai",
+  "context_files": [
+    "CLAUDE.md",
+    ".claude/settings.json",
+    ".claude/memory/project-context.md",
+    ".claude/memory/decisions.md",
+    ".claude/memory/api-contracts.md",
+    ".claude/rules/coding-rules.md",
+    ".claude/rules/design-rules.md",
+    ".claude/rules/security-rules.md"
+  ],
+  "auto_load": [
+    ".claude/skills/nextjs.md",
+    ".claude/skills/materialui.md",
+    ".claude/skills/typescript.md"
+  ],
+  "agents": {
+    "frontend": ".claude/agents/frontend-agent.md",
+    "backend": ".claude/agents/backend-agent.md",
+    "ui": ".claude/agents/ui-agent.md",
+    "data": ".claude/agents/data-agent.md",
+    "review": ".claude/agents/review-agent.md"
+  },
+  "hooks": {
+    "pre_build": ".claude/hooks/pre-build.md",
+    "post_edit": ".claude/hooks/post-edit.md",
+    "pre_commit": ".claude/hooks/pre-commit.md",
+    "on_error": ".claude/hooks/on-error.md"
+  },
+  "ignore": [
+    "node_modules",
+    ".next",
+    ".git",
+    "*.log"
+  ]
+}

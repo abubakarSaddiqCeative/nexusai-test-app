@@ -1,0 +1,123 @@
+[
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "description": "Leading AI research lab creating GPT series and safety-focused AI systems.",
+    "country": "USA",
+    "founded": 2015,
+    "modelCount": 11,
+    "emoji": "🧠",
+    "color": "#00A67E",
+    "featuredModels": ["GPT-5.4", "Sora 2"]
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "description": "Safety-focused AI company behind the Claude model family.",
+    "country": "USA",
+    "founded": 2021,
+    "modelCount": 8,
+    "emoji": "👑",
+    "color": "#C45C26",
+    "featuredModels": ["Opus 4.6", "Sonnet 4.6", "Haiku 4.5"]
+  },
+  {
+    "id": "google",
+    "name": "Google DeepMind",
+    "description": "Google's AI research division combining DeepMind and Google Brain.",
+    "country": "UK/USA",
+    "founded": 2010,
+    "modelCount": 8,
+    "emoji": "🔬",
+    "color": "#4285F4",
+    "featuredModels": ["Gemini 3.1 Pro", "Veo 3"]
+  },
+  {
+    "id": "xai",
+    "name": "xAI (Grok)",
+    "description": "Elon Musk's AI company focused on real-time information and X integration.",
+    "country": "USA",
+    "founded": 2023,
+    "modelCount": 2,
+    "emoji": "✖️",
+    "color": "#1DA1F2",
+    "featuredModels": ["Grok-4-1", "Grok-Imagine"]
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "description": "Chinese AI lab offering high-performance open-source models.",
+    "country": "China",
+    "founded": 2023,
+    "modelCount": 6,
+    "emoji": "🔍",
+    "color": "#1890FF",
+    "featuredModels": ["V3", "V3.2", "R1"]
+  },
+  {
+    "id": "meta",
+    "name": "Meta (Llama)",
+    "description": "Meta's open-source AI initiative with the Llama model family.",
+    "country": "USA",
+    "founded": 2013,
+    "modelCount": 2,
+    "emoji": "🦙",
+    "color": "#0082FB",
+    "featuredModels": ["Llama 4 Maverick", "Llama 4 Scout"]
+  },
+  {
+    "id": "alibaba",
+    "name": "Alibaba (Qwen)",
+    "description": "Alibaba's Qwen series — strong multilingual and APAC-focused models.",
+    "country": "China",
+    "founded": 1999,
+    "modelCount": 2,
+    "emoji": "🌏",
+    "color": "#FF6A00",
+    "featuredModels": ["Qwen3-Max", "Qwen3-Coder"]
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral AI",
+    "description": "European AI lab focused on efficient, open-weight language models.",
+    "country": "France",
+    "founded": 2023,
+    "modelCount": 8,
+    "emoji": "🌀",
+    "color": "#FF7000",
+    "featuredModels": ["Devstral 2", "Mistral Medium 3.1"]
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA NIM",
+    "description": "NVIDIA's inference microservices platform with enterprise-grade models.",
+    "country": "USA",
+    "founded": 1993,
+    "modelCount": 4,
+    "emoji": "🟢",
+    "color": "#76B900",
+    "featuredModels": ["Nemotron Ultra", "Nano"]
+  },
+  {
+    "id": "moonshot",
+    "name": "Moonshot (Kimi)",
+    "description": "Chinese AI startup behind the Kimi series with long context capabilities.",
+    "country": "China",
+    "founded": 2023,
+    "modelCount": 2,
+    "emoji": "🌙",
+    "color": "#6366F1",
+    "featuredModels": ["k2.5", "k2-Thinking"]
+  },
+  {
+    "id": "zhipu",
+    "name": "GLM (Zhipu)",
+    "description": "Zhipu AI's GLM series — strong bilingual Chinese-English models.",
+    "country": "China",
+    "founded": 2019,
+    "modelCount": 3,
+    "emoji": "💎",
+    "color": "#8B5CF6",
+    "featuredModels": ["GLM-5", "GLM-4.7", "GLM-4.6V"]
+  }
+]

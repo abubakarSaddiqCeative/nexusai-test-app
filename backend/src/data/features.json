@@ -1,0 +1,38 @@
+[
+  {
+    "id": "guided-discovery",
+    "title": "Guided Discovery Chat",
+    "description": "I'll greet you, ask about your goals, and have a genuine conversation before recommending models. No overwhelming lists.",
+    "emoji": "⏱️"
+  },
+  {
+    "id": "prompt-guide",
+    "title": "Prompt Engineering Guide",
+    "description": "Every model includes tailored prompt templates, principles, and examples so you get the best output from day one.",
+    "emoji": "📐"
+  },
+  {
+    "id": "agent-builder",
+    "title": "Agent Builder",
+    "description": "Step-by-step agent creation guides for every model — system prompts, tool configuration, memory setup, deployment.",
+    "emoji": "🤖"
+  },
+  {
+    "id": "flexible-pricing",
+    "title": "Flexible Pricing",
+    "description": "Free tiers, pay-per-use, subscriptions, and enterprise plans. Transparent pricing with no hidden fees.",
+    "emoji": "💰"
+  },
+  {
+    "id": "user-reviews",
+    "title": "User Reviews & Ratings",
+    "description": "Verified reviews from real builders, benchmark scores, and detailed I/O specs to help you choose confidently.",
+    "emoji": "⭐"
+  },
+  {
+    "id": "research-feed",
+    "title": "Research Feed",
+    "description": "Daily curated AI research, model releases, and breakthroughs from top labs — stay ahead of the curve.",
+    "emoji": "📰"
+  }
+]

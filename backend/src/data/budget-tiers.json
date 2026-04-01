@@ -1,0 +1,50 @@
+[
+  {
+    "id": "free",
+    "label": "Free & Open Source",
+    "priceLabel": "Free",
+    "emoji": "🆓",
+    "color": "#00BFA5",
+    "bgColor": "#E0F7F4",
+    "models": ["Llama 4 Maverick", "Llama 4 Scout", "DeepSeek-V3", "DeepSeek-R1"],
+    "description": "Self-host with zero API cost.",
+    "count": 6,
+    "cta": "6 models available →"
+  },
+  {
+    "id": "budget",
+    "label": "Budget — Under $0.50/1M",
+    "priceLabel": "Under $0.50/1M",
+    "emoji": "💰",
+    "color": "#3B82F6",
+    "bgColor": "#EFF6FF",
+    "models": ["Gemini 3.1 Flash-Lite", "Mistral Medium", "Nemotron Nano", "Gemini Flash Image"],
+    "description": "Best performance per dollar.",
+    "count": 9,
+    "cta": "9 models available →"
+  },
+  {
+    "id": "mid-range",
+    "label": "Mid-Range — $1–$5/1M",
+    "priceLabel": "$1–$5/1M",
+    "emoji": "⚖️",
+    "color": "#F59E0B",
+    "bgColor": "#FFFBEB",
+    "models": ["Claude Sonnet 4.6", "Claude Haiku 4.5", "Gemini 3.1 Pro", "GPT-5.4", "Qwen3-Max"],
+    "description": "Best value for production workloads.",
+    "count": 11,
+    "cta": "11 models available →"
+  },
+  {
+    "id": "premium",
+    "label": "Premium — $5+/1M",
+    "priceLabel": "$5+/1M",
+    "emoji": "🏆",
+    "color": "#C45C26",
+    "bgColor": "#FFF5EF",
+    "models": ["Claude Opus 4.6", "Sora 2 Pro", "gpt-image-1.5"],
+    "description": "Top-tier quality for demanding workloads.",
+    "count": 5,
+    "cta": "5 models available →"
+  }
+]

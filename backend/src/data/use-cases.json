@@ -1,0 +1,66 @@
+[
+  {
+    "id": "code-generation",
+    "title": "Code Generation",
+    "description": "Build faster with AI-powered coding assistants that understand context.",
+    "emoji": "💻",
+    "cta": "Start building →",
+    "models": ["Claude Opus 4.6", "Devstral 2", "GPT-5.4", "Qwen3-Coder"]
+  },
+  {
+    "id": "image-generation",
+    "title": "Image Generation",
+    "description": "Create stunning visuals from text prompts with leading image models.",
+    "emoji": "🎨",
+    "cta": "Create images →",
+    "models": ["gpt-image-1.5", "Grok-Imagine-Pro", "Gemini Flash Image"]
+  },
+  {
+    "id": "ai-agents",
+    "title": "AI Agents",
+    "description": "Automate complex workflows with autonomous AI agent frameworks.",
+    "emoji": "🤖",
+    "cta": "Build agents →",
+    "models": ["GPT-5.4", "Claude Opus 4.6", "kimi-k2.5", "Grok-4-1"]
+  },
+  {
+    "id": "document-analysis",
+    "title": "Document Analysis",
+    "description": "Extract insights from PDFs, contracts, and reports at scale.",
+    "emoji": "📄",
+    "cta": "Analyse docs →",
+    "models": ["Claude Sonnet 4.6", "Gemini 3.1 Pro", "Nemotron Ultra"]
+  },
+  {
+    "id": "video-generation",
+    "title": "Video Generation",
+    "description": "Generate cinematic video content from text descriptions.",
+    "emoji": "🎬",
+    "cta": "Create video →",
+    "models": ["Sora 2 Pro", "Veo 3.1", "Grok-Imagine-Video"]
+  },
+  {
+    "id": "voice-audio",
+    "title": "Voice & Audio",
+    "description": "Add natural voice synthesis and audio understanding to your apps.",
+    "emoji": "🔊",
+    "cta": "Add voice →",
+    "models": ["Gemini-TTS", "ElevenLabs", "Whisper v3"]
+  },
+  {
+    "id": "multilingual",
+    "title": "Multilingual / Translation",
+    "description": "Translate and localise content across 119+ languages with high accuracy.",
+    "emoji": "🌍",
+    "cta": "Go multilingual →",
+    "models": ["Qwen3-Max (119 langs)", "Gemini 3.1 Flash-Lite", "GLM-4.7"]
+  },
+  {
+    "id": "math-research",
+    "title": "Math & Research",
+    "description": "Solve complex problems and accelerate research with reasoning models.",
+    "emoji": "🔢",
+    "cta": "Start researching →",
+    "models": ["DeepSeek-R1", "QwQ-32B", "Gemini 3.1 Pro"]
+  }
+]

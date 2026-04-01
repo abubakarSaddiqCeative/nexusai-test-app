@@ -1,0 +1,69 @@
+{
+  "project_name": "NexusAI",
+  "version": "1.0.0",
+  "language": "typescript",
+  "frontend_framework": "nextjs-14",
+  "backend_framework": "nestjs",
+  "router": "app-router",
+  "ui_library": "material-ui-v5",
+  "database": "mongodb",
+  "auth": "nestjs-jwt",
+  "node_version": ">=18.0.0",
+  "package_manager": "npm",
+
+  "ai_behavior": {
+    "always_use_typescript": true,
+    "prefer_server_components": true,
+    "use_client_only_when_needed": true,
+    "no_tailwind": true,
+    "no_inline_styles": true,
+    "data_source": "nestjs_api",
+    "backend": "nestjs",
+    "backend_port": 3001,
+    "frontend_port": 3000,
+    "api_base_url": "http://localhost:3001",
+    "auth_via": "nestjs_jwt",
+    "no_nextauth": true,
+    "auto_read_memory": true,
+    "auto_update_completed_tasks": true
+  },
+
+  "code_style": {
+    "semicolons": true,
+    "quotes": "double",
+    "indent": 2,
+    "trailing_comma": "es5",
+    "max_line_length": 100,
+    "component_exports": "named"
+  },
+
+  "theme": {
+    "primary": "#C45C26",
+    "background": "#F5F0EB",
+    "dark": "#1A1A1A",
+    "white": "#FFFFFF",
+    "border_radius_card": "12px",
+    "font": "Inter"
+  },
+
+  "protected_routes": ["/chat", "/agents"],
+  "public_routes": ["/", "/marketplace", "/discover"],
+  "auth_routes": ["/signin", "/signup"],
+
+  "data_files": {
+    "models": "/data/models.json",
+    "labs": "/data/labs.json",
+    "agents": "/data/agents.json",
+    "research": "/data/research.json",
+    "comparison": "/data/comparison.json",
+    "use_cases": "/data/use-cases.json"
+  },
+
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Write(*)",
+      "Edit(*)"
+    ]
+  }
+}

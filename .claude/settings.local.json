@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "WebFetch(domain:nexusai-db.netlify.app)",
+      "Bash(npx @nestjs/cli new backend --package-manager npm --skip-git --strict)",
+      "Bash(npm install:*)",
+      "Bash(cd /c/Users/Orcalo PC/Documents/nexusAI-test/frontend)"
+    ]
+  }
+}
