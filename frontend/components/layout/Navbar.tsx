@@ -25,10 +25,10 @@ import { getCurrentUser, logout } from "@/lib/auth"
 import type { AuthUser } from "@/types"
 
 const navLinks = [
-  { label: "Chat Hub", href: "/chat" },
-  { label: "Marketplace", href: "/marketplace" },
-  { label: "Agents", href: "/agents" },
-  { label: "Discover New", href: "/discover" },
+  { label: "Chat Hub", href: "/chat", icon: "💬" },
+  { label: "Marketplace", href: "/marketplace", icon: "🛒" },
+  { label: "Agents", href: "/agents", icon: "🤖" },
+  { label: "Discover New", href: "/discover", icon: "🧭" },
 ]
 
 export function Navbar() {
@@ -77,7 +77,7 @@ export function Navbar() {
             sx={{
               width: 32,
               height: 32,
-              backgroundColor: "#4DA3FF",
+              backgroundColor: "#C45C26",
               borderRadius: 1.5,
               display: "flex",
               alignItems: "center",
@@ -100,24 +100,39 @@ export function Navbar() {
         {/* Desktop Nav */}
         {!isMobile && (
           <Box sx={{ display: "flex", gap: 0.5, flex: 1 }}>
-            {navLinks.map((link) => (
-              <Button
-                key={link.label}
-                component="a"
-                href={link.href}
-                sx={{
-                  color: pathname === link.href ? "#4DA3FF" : "#555",
-                  fontWeight: pathname === link.href ? 600 : 400,
-                  fontSize: "0.9rem",
-                  px: 1.5,
-                  borderBottom: pathname === link.href ? "2px solid #4DA3FF" : "2px solid transparent",
-                  borderRadius: 0,
-                  "&:hover": { color: "#1A1A1A", backgroundColor: "transparent" },
-                }}
-              >
-                {link.label}
-              </Button>
-            ))}
+            {navLinks.map((link) => {
+              const isActive = pathname === link.href
+              return (
+                <Box
+                  key={link.label}
+                  component="a"
+                  href={link.href}
+                  sx={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 0.75,
+                    px: 1.5,
+                    py: 0.6,
+                    borderRadius: 10,
+                    textDecoration: "none",
+                    fontSize: "0.875rem",
+                    fontWeight: isActive ? 600 : 400,
+                    color: isActive ? "#1A1A1A" : "#777",
+                    backgroundColor: isActive ? "#F0EFEC" : "transparent",
+                    transition: "all 0.15s",
+                    "&:hover": {
+                      backgroundColor: isActive ? "#F0EFEC" : "#F5F4F2",
+                      color: "#1A1A1A",
+                    },
+                  }}
+                >
+                  <Typography component="span" sx={{ fontSize: "0.875rem", lineHeight: 1 }}>
+                    {link.icon}
+                  </Typography>
+                  {link.label}
+                </Box>
+              )
+            })}
           </Box>
         )}
 
@@ -157,7 +172,7 @@ export function Navbar() {
                   component="a"
                   href="/signup"
                   variant="contained"
-                  sx={{ backgroundColor: "#4DA3FF", "&:hover": { backgroundColor: "#2F86E6" }, px: 2.5 }}
+                  sx={{ backgroundColor: "#C45C26", "&:hover": { backgroundColor: "#A8481B" }, px: 2.5 }}
                 >
                   Try free →
                 </Button>
@@ -180,7 +195,7 @@ export function Navbar() {
           <List>
             {navLinks.map((link) => (
               <ListItemButton key={link.label} component="a" href={link.href} onClick={() => setDrawerOpen(false)}>
-                <ListItemText primary={link.label} />
+                <ListItemText primary={`${link.icon}  ${link.label}`} />
               </ListItemButton>
             ))}
             <Divider sx={{ my: 1 }} />
